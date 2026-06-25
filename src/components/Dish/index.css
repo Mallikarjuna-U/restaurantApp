@@ -1,0 +1,19 @@
+.dish-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid gray;
+  margin-top: 5px;
+  padding: 5px;
+  width: 97%;
+  height: 100%;
+}
+
+.quantity-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100px;
+}

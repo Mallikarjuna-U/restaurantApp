@@ -1,0 +1,8 @@
+.active {
+  text-decoration: underline;
+  color: rgb(87, 167, 34);
+}
+
+.menu-item {
+  border: none;
+}
